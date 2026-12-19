@@ -31,7 +31,7 @@ Volume dan network terisolasi:
 
 ## 📂 Struktur Berkas
 ```text
-├── .env                       # Variabel lingkungan & kredensial container
+├── .env.example               # Variabel lingkungan & kredensial container
 ├── docker-compose.yml         # Konfigurasi orkestrasi container Docker
 ├── init_salam_dan_roles.sql   # DDL skema SALAM, tabel, trigger audit, role & hak akses
 └── README.md                  # Dokumentasi proyek
@@ -40,6 +40,8 @@ Volume dan network terisolasi:
 ---
 
 ## 🚀 Cara Menjalankan
+
+0. **Siapkan konfigurasi**: salin `.env.example` menjadi `.env`, lalu isi kata sandinya.
 
 1. **Jalankan Container dengan Docker Compose**:
    ```bash
@@ -53,7 +55,7 @@ Volume dan network terisolasi:
 
 3. **Akses pgAdmin**:
    - URL: `http://localhost:44145`
-   - Email: `rlfiann26@gmail.com`
+   - Email: sesuai `PGADMIN_DEFAULT_EMAIL` di `.env`
    - Password: Sesuai konfigurasi `.env`
 
 4. **Koneksi Database dari pgAdmin / DBeaver / Client**:
